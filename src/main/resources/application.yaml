@@ -1,0 +1,10 @@
+gg:
+  jte:
+    development-mode: true
+spring:
+  application:
+    name: security-base
+  sql:
+    init:
+      mode: always
+      schema-locations: classpath:schema.sql
